@@ -7,6 +7,16 @@ let currentSlides = [];
 let bouncingNextBtnOn = true;
 
 /***
+ * Object interactions stay locked until the user dismisses the tutorial.
+ */
+let objectInteractionsEnabled = false;
+
+function enableObjectInteractions() {
+    objectInteractionsEnabled = true;
+    document.body.classList.add('interactions-enabled');
+}
+
+/***
  * This function determines if the user is on a mobile device or not.
  */
 function isMobileDevice() {
@@ -336,7 +346,10 @@ function setupDotClickHandlers() {
  */
 document.querySelectorAll('.object').forEach(object => {
     object.addEventListener('click', function(e) {
+        if (!objectInteractionsEnabled) return;
+
         e.stopPropagation();
+
         const popup = document.getElementById('popup');
         createSlides(this.dataset.info);
         popup.style.display = 'block';
@@ -402,6 +415,8 @@ document.addEventListener('keydown', (event) => {
 const objects = document.querySelectorAll('.object');
 objects.forEach((object) => {
     object.addEventListener('mouseenter', function () {
+        if (!objectInteractionsEnabled) return;
+
         const soundId = object.getAttribute('data-sound');
 
         if (soundId) {
@@ -444,11 +459,12 @@ function closePopup() {
 }
 
 /***
- * This function closes the tutorial pop-up when the got it butotn is clicked.
+ * This function closes the tutorial pop-up when the got it button is clicked.
  */
 document.querySelector('.tutorial-got-it-btn').addEventListener('click', () => {
     const tutorialContainer = document.querySelector('.tutorial-container');
     tutorialContainer.style.display = 'none';
+    enableObjectInteractions();
 });
 
 /***
@@ -456,6 +472,8 @@ document.querySelector('.tutorial-got-it-btn').addEventListener('click', () => {
  */
 document.querySelectorAll('.hidden-object').forEach(object => {
     object.addEventListener('click', (e) => {
+        if (!objectInteractionsEnabled) return;
+
         e.stopPropagation();
 
         const objectId = object.getAttribute('id');

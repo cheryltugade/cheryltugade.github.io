@@ -13,6 +13,19 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+/* Remove pointer events when object interactions are not enabled */
+body:not(.interactions-enabled) .object,
+body:not(.interactions-enabled) .hidden-object {
+    pointer-events: none;
+}
+
+/* Remove object transform on hover when object interactions are not enabled */
+body.interactions-enabled .object:hover {
+    transform: scale(1.05);   /* your current hover transform */
+    cursor: var(--pointer-cursor);
+}
+
+
 :root {
     --pointer-cursor: url('media/icons/pointer.png'), auto;
     --regular-cursor: url('media/icons/cursor.png'), auto;

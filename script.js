@@ -189,7 +189,10 @@ function createSlides(info) {
                 slideContent += `
                 <img class="popup-image" style="max-height:60%" id="${slide.image_orientation}" src="${slide.image}" alt="Slide ${index + 1}">
             `;
-
+            } else if (slide.image === "media/easter_eggs_popup/tinyhome.png") {
+                slideContent += `
+                <img class="popup-image" style="max-height:50%" id="${slide.image_orientation}" src="${slide.image}" alt="Slide ${index + 1}">
+            `;
             } else {
                 slideContent += `
                 <img class="popup-image" id="${slide.image_orientation}" src="${slide.image}" alt="Slide ${index + 1}">

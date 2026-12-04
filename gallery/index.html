@@ -4,7 +4,7 @@
     <title>A Gallery of "Useless" Projects</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=block" rel="stylesheet">
     <link type="text/css" rel="stylesheet" href="normalize.css" />
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="media/icons/favicon.ico" type="image/x-icon">
@@ -21,12 +21,33 @@
         <img src="media/icons/enter_gallery.png" alt="Enter" id="splash-enter-btn">
     </div>
 
-    <!-- Rotate Message-->
-    <div id="rotate-message">
-        <p class="rotate-text">Unfortunately, A Gallery of "Useless" Projects is currently not optimized for mobile devices :(</p>
-        <p class="rotate-text">For the best experience, please visit my website from a desktop or laptop computer.</p>
-        <p class="rotate-text">Thank you!</p>
+    <!-- Mobile Disclaimer-->
+    <div id="mobile-disclaimer">
+        <section class="mobile-disclaimer-panel">
+            <p class="mobile-disclaimer-text">Unfortunately, A Gallery of "Useless" Projects is currently not optimized for mobile devices :(</p>
+            <p class="mobile-disclaimer-text">For the best experience, please visit my website from a desktop or laptop computer.</p>
+            <p class="mobile-disclaimer-text">Thank you!</p>
+            <img id="disclaimer-down-arrow" src="media/icons/down_arrow_white.png" alt="Scroll down">
+        </section>
+
+        <section class="mobile-preview-panel">
+            <p class="mobile-preview-heading">Here's a little preview...</p>
+            <div class="mobile-preview">
+                <img src="media/mobile_preview/1.png" alt="">
+                <img src="media/mobile_preview/2.png" alt="">
+                <img src="media/mobile_preview/3.png" alt="">
+                <img src="media/mobile_preview/4.png" alt="">
+                <img src="media/mobile_preview/5.png" alt="">
+                <img src="media/mobile_preview/6.png" alt="">
+                <img src="media/mobile_preview/7.png" alt="">
+                <img src="media/mobile_preview/8.png" alt="">
+                <img src="media/mobile_preview/9.png" alt="">
+            </div>
+            <p class="mobile-preview-footer">For the best experience, please visit my website from a desktop or laptop computer.</p>
+            <p class="mobile-preview-footer">Thank you!</p>
+        </section>
     </div>
+
 
     <div class="tutorial-container">
         <div class="tutorial-content">
@@ -377,7 +398,7 @@
                         <img src="media/icons/left_arrow.png" alt="Previous" class="btn-icon">
                     </button>
                     <button class="nav-btn next-btn">
-                        <img src="media/icons/right_arrow.png" alt="Previous" class="btn-icon">
+                        <img src="media/icons/right_arrow.png" alt="Next" class="btn-icon">
                     </button>
                 </div>
             </div>

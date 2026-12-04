@@ -26,19 +26,15 @@ function isMobileDevice() {
 /***
  * This function determines if the user is on a mobile device or not.
  */
-function rotateMessageIfPortraitMobileDevice() {
-    const rotateMessage = document.getElementById('rotate-message');
-    
-    if (isMobileDevice() && window.innerWidth < window.innerHeight) {
-        rotateMessage.style.visibility = 'visible';
-        rotateMessage.style.display = 'flex';
-    } else {
-        rotateMessage.style.display = 'none';
-    }
+function showMobileDisclaimerIfPortraitMobileDevice() {
+    const el = document.getElementById('mobile-disclaimer');
+    const show = isMobileDevice() && window.innerWidth < window.innerHeight;
+    el.classList.toggle('hidden', !show);
 }
-// Check whether to show rotate message upon load and resize
-window.addEventListener('load', rotateMessageIfPortraitMobileDevice);
-window.addEventListener('resize', rotateMessageIfPortraitMobileDevice);
+
+// Check whether to show mobile disclaimer upon load and resize
+window.addEventListener('load', showMobileDisclaimerIfPortraitMobileDevice);
+window.addEventListener('resize', showMobileDisclaimerIfPortraitMobileDevice);
 
 /***
  * This function triggers the bounce-in animation for the 'Explore World' button when the splash screen loads.

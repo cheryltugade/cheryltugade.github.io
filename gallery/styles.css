@@ -593,6 +593,17 @@ body.interactions-enabled .object:hover {
     color: white;
 }
 
+#mobile-splash-down-arrow {
+    position: absolute;
+    bottom: 3vh;
+    left: 50%;
+    transform: translateX(-50%);
+    width: clamp(40px, 5vw, 80px);
+    height: auto;
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+
 /***
  * Tutorial Page
  */
@@ -659,45 +670,122 @@ body.interactions-enabled .object:hover {
 }
 
 /***
- * Rotate Device Message
+ * Mobile Disclaimer
  */
-#rotate-message {
+/***
+ * Mobile Disclaimer
+ */
+#mobile-disclaimer {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+    inset: 0;
     background-color: black;
     color: white;
     display: none;
-    visibility: hidden;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
     z-index: 9999;
-    flex-direction: column;
-    padding: 2rem; /* Add space inside the container */
-    box-sizing: border-box; /* Makes padding not affect width/height */
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     font-family: "Gloria Hallelujah", sans-serif;
+
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
 }
 
-.rotate-text {
-    font-family: "Gloria Hallelujah", sans-serif;
-    font-size: clamp(1rem, 7vw, 1.5rem); /* min(8vw, 8vh) */
+#mobile-disclaimer.visible {
+    display: block;
+}
+
+/* First screen: fills the viewport, content centered */
+.mobile-disclaimer-panel {
+    position: relative;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding: 2rem 2.5rem 6rem;
+    box-sizing: border-box;
+
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.mobile-disclaimer-text {
+    font-size: clamp(1.1rem, 5.5vw, 1.5rem);
     line-height: 1.5;
+    margin: 0;
+    max-width: 480px;
+}
+
+/* Arrow pinned to the bottom of the first screen, bouncing */
+#disclaimer-down-arrow {
+    position: absolute;
+    bottom: 2vh;
+    left: 50%;
+    width: clamp(20px, 6vw, 32px);
+    height: auto;
+    cursor: pointer;
+    animation: bounce-centered 1.5s infinite ease-in-out;
+}
+
+@keyframes bounce-centered {
+    0%, 100% { transform: translate(-50%, 0); }
+    50%      { transform: translate(-50%, -15px); }
+}
+
+/* Second screen: the preview */
+.mobile-preview-panel {
+    padding: 2rem 2.5rem 3rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.mobile-preview-heading {
+    font-size: clamp(1.15rem, 5.5vw, 1.5rem);   /* was clamp(1rem, 4.5vw, 1.3rem) */
+    margin: 0 0 1.5rem;
+    text-align: center;
+    max-width: 560px;   /* was 640px */
+}
+
+.mobile-preview {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 560px;   /* was 640px — keeps images aligned with the text */
+}
+
+.mobile-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.mobile-preview-footer {
+    font-size: clamp(1.1rem, 5.5vw, 1.5rem);
+    line-height: 1.5;
+    margin: 2.5rem 0 0;
+    text-align: center;
+    max-width: 560px;
+}
+
+.mobile-preview-footer + .mobile-preview-footer {
+    margin-top: 0.75rem;
 }
 
 @media (max-width: 768px) and (orientation: portrait) {
-    #rotate-message {
-        display: flex;
+    #mobile-disclaimer {
+        display: block;
     }
 }
 
-.message {
-    opacity: 0;
-    transition: opacity 3s ease;
-    margin-top: 5px;
-  }
-  .message.visible {
-    opacity: 1;
-  }
+#mobile-disclaimer.hidden {
+    display: none !important;
+}

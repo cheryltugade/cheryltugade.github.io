@@ -1,391 +1,47 @@
-<html>
-
-<head>
-    <title>A Gallery of "Useless" Projects</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-    <link type="text/css" rel="stylesheet" href="normalize.css" />
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="media/icons/favicon.ico" type="image/x-icon">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cheryl Tugade</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      font-size: 18px;
+      line-height: 1.8;
+      max-width: 520px;
+      margin: 80px auto;
+      padding: 0 24px;
+      color: #111;
+      background: #fff;
+    }
+    a { color: #111; }
+    p { margin: 0 0 1em; }
+    h1 { font-size: 18px; font-weight: normal; color: #111; margin: 0 0 1em; }
+    h2 { font-size: 18px; font-weight: normal; color: #999; margin: 2em 0 0.5em; }
+    h2:first-child { margin-top: 0; }
+  </style>
+  <script async="" data-id="101502447" src="./Cheryl Tugade_files/js"></script>
 </head>
-
 <body>
-    <!-- Splash Page -->
-    <div class="splash-container">
-        <p class="splash-title">A Gallery of "Useless" Projects</p>
-        <img src="media/other/wastebasket.png" alt="Welcome" id="splash-prof-image">
-        <p class="splash-text">Hi, I'm Cheryl. I often feel torn between following my curiosity and working on something "useful".</p>
-        <img src="media/icons/enter_gallery.png" alt="Enter" id="splash-enter-btn">
-    </div>
 
-    <!-- Rotate Message-->
-    <div id="rotate-message">
-        <p class="rotate-text">Unfortunately, A Gallery of "Useless" Projects is currently not optimized for mobile devices :(</p>
-        <p class="rotate-text">For the best experience, please visit my website from a desktop or laptop computer.</p>
-        <p class="rotate-text">Thank you!</p>
-    </div>
+  <h1>Hi, I'm Cheryl.</h1>
 
-    <div class="tutorial-container">
-        <div class="tutorial-content">
-            <p class="tutorial-title">Welcome to A Gallery of "Useless" Projects!</p>
-            <p class="tutorial-text">Click on objects to explore different projects I've worked on :)<br>For the best experience, view this site full-screen with volume on.</p>
-            <button class="tutorial-got-it-btn"><img src="media/icons/gotit.png" alt="Got it!" class="btn-icon"></button>
-        </div>
-    </div>  
-    
-    <!-- Main Page -->
-    <div class="background">   
-        <div class="room">
-            <!-- Tutorial Pop-up -->
-            
+  <h2>What I do</h2>
 
-            <!-- Room Background -->
-            <video autoplay muted loop playsinline class="room-video">
-                <source src="media/backgrounds/background.mp4" type="video/mp4" id="video-source"> Your browser does not support the video tag.
-            </video>
+  <p>I build design software at <a target="_blank" rel="noopener" href="https://www.figma.com/">Figma</a>.</p>
 
-            <!-- Sound Effects -->
-            <audio id="hover-sound-welcome-mat" src="media/sound_effects/welcome_mat.mp3" preload="auto"></audio>
-            <audio id="hover-sound-drawing" src="media/sound_effects/drawing.m4a" preload="auto"></audio>
-            <audio id="hover-sound-notebook" src="media/sound_effects/notebook.mp3" preload="auto"></audio>
-            <audio id="hover-sound-puzzle" src="media/sound_effects/puzzle.mp3" preload="auto"></audio>
-            <audio id="hover-sound-record-player" src="media/sound_effects/record_player.mp3" preload="auto"></audio>
-            <audio id="hover-sound-tv" src="media/sound_effects/tv.mp3" preload="auto"></audio>
-            <audio id="hover-sound-gumball-machine" src="media/sound_effects/gumball_machine.mp3" preload="auto"></audio>
-            <audio id="hover-sound-poster" src="media/sound_effects/poster.mp3" preload="auto"></audio>
-            <audio id="hover-sound-couch" src="media/sound_effects/couch.m4a" preload="auto"></audio>
-            <audio id="hover-sound-figurine" src="media/sound_effects/figurine.m4a" preload="auto"></audio>
-            <audio id="hover-sound-books" src="media/sound_effects/books.mp3" preload="auto"></audio>
-            <audio id="hover-sound-eggs" src="media/sound_effects/easter_eggs.m4a" preload="auto"></audio>
+  <p>I'm also a singer-songwriter. You can check out my music <a target="_blank" rel="noopener" href="https://www.linktr.ee/cheryltugade">here</a>.</p>
 
+  <p>I recently started writing 5 things I find interesting each week on <a target="_blank" rel="noopener" href="https://cheryltugade.substack.com/">Substack</a>.</p>
 
-            <!-- Welcome Mat -->
-             <!--   -->
-            <svg class="object" id="welcome-mat" viewBox="0 0 1184 503" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-welcome-mat" data-info='[
-                    {"title": "Welcome to the gallery! It’s nice to meet you..."},
-                    {"title": "Hi, I’m Cheryl Tugade",
-                    "text": "Hi, I’m Cheryl, and I built this website as a home for all the creative curiosities I’ve followed. You might be wondering why I created it, and the purpose behind it…",
-                    "image": "media/mat_popup/photo1.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://www.cheryltugade.com"},
-                    {"title": "I often feel torn between curiosity and \"usefulness\"",
-                    "text": "I often feel torn between following my curiosity and working on something others would think is \"useful\". I feel like I’m falling behind if I’m not focused on achieving success at one thing.",
-                    "image": "media/mat_popup/photo2.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://www.cheryltugade.com"},
-                    {"title": "But I’ve decided to follow my curiosity anyway",
-                    "text": "Despite this, I’ve decided to follow my curiosity—from writing songs to trying standup to coding a mini-game. I wanted a way to bring together all these random projects I’ve pursued...",
-                    "image": "media/mat_popup/photo3.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://www.cheryltugade.com"},
-                    {"title": "So, I built this website",
-                    "text": "So, I built this website. A Gallery of \"Useless\" Projects. A way to challenge my idea of what’s \"useless\" and what’s not. It’s also a reminder to myself: <strong>keep making stuff you find interesting and cool.</strong> After all, if you find it cool, maybe someone else will too...",
-                    "image": "media/mat_popup/photo4.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://www.cheryltugade.com"},
-                    {"title": "If you’ve resonated with any of this... let me know!",
-                    "text": "Feel free to email me at cheryl@tugade.net. I like meeting new people :)",
-                    "image": "media/mat_popup/photo5.jpg",
-                    "image_orientation": "portrait",
-                    "link": "mailto:cheryl@tugade.net?subject=I’m+from+A+Gallery+of+%22Useless%22+Projects"}
-                ]'>
-                <image href="media/objects/welcome_mat.png" />
-            </svg>
+  <h2>Past Projects</h2>
 
-            <!-- Gumball Machine -->
-            <svg class="object" id="gumball-machine" viewBox="0 0 483 1083" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-gumball-machine" data-info='[
-                    {"title": "I took a standup comedy class from June - July 2024."},
-                    {"youtube_link": "https://www.youtube.com/embed/ng4yCfxj9yw?si=egSuOY5ismL-lKy9"}
-                ]'>
-                <image href="media/objects/gumball_machine.png" />
-            </svg>
+  <p>I like following my random curiosities, wherever they take me. <a target="_blank" rel="noopener" href="https://cheryltugade.com/gallery/">Here</a> is an interactive gallery of stuff I've explored.</p>
 
-            <!-- Record Player -->
-            <svg class="object" id="record-player" viewBox="0 0 688 651" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-record-player" data-info='[
-                    {"title": "I started releasing original music in June 2018."},
-                    {"spotify_link": "https://open.spotify.com/embed/track/7jM5yEyuEx98eVHJ3VTv1k?utm_source=generator"},
-                    {"spotify_link": "https://open.spotify.com/embed/track/4Z69VsztWnCw7whBorLVfL?utm_source=generator"},
-                    {"spotify_link": "https://open.spotify.com/embed/track/0J1Q4oT4eW3oaTMVa16qsM?utm_source=generator"},
-                    {"spotify_link": "https://open.spotify.com/embed/track/1ZRRictIZqY640Jog3gbQg?utm_source=generator"},
-                    {"spotify_link": "https://open.spotify.com/embed/track/4ZS8ZgDfl0h9v8D4uYB3h2?utm_source=generator"},
-                    {"spotify_link": "https://open.spotify.com/embed/track/15SzCx7pQYkhJxbY9m7tzr?utm_source=generator"}
-                ]'>
-                <image href="media/objects/record_player.png" />
-            </svg>
+  <p>I wrote a <a target="_blank" rel="noopener" href="https://distrokid.com/hyperfollow/cheryltugade/dear-mom-and-dad-2">song</a> about growing up with Asian immigrant parents and wanting to make them proud while being true to myself. I made a <a target="_blank" rel="noopener" href="https://youtu.be/yAY-0YB_aNg?si=YDXLWIcPG5HTMxMU">music video</a> too.</p>
 
-            <!-- Drawing -->
-            <svg class="object" id="drawing" viewBox="0 0 706 862" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-drawing" data-info='[
-                    {"title": "I started drawing in 2021."},
-                    {
-                        "image_orientation": "landscape",
-                        "image": "media/drawing_popup/drawing1.JPG"
-                    },
-                    {
-                        "image_orientation": "landscape", 
-                        "image": "media/drawing_popup/drawing2.JPG"
-                    },
-                    {
-                        "image_orientation": "portrait",
-                        "image": "media/drawing_popup/drawing3.JPG"
-                    },
-                    {
-                        "image_orientation": "portrait",
-                        "image": "media/drawing_popup/drawing4.JPG"
-                    },
-                    {
-                        "image_orientation": "landscape",
-                        "image": "media/drawing_popup/drawing5.JPG"
-                    },
-                    {
-                        "image_orientation": "landscape",
-                        "image": "media/drawing_popup/drawing6.JPG"
-                    },
-                    {
-                        "image_orientation": "portrait", 
-                        "image": "media/drawing_popup/drawing7.JPG"
-                    },
-                    {
-                        "image_orientation": "landscape",
-                        "image": "media/drawing_popup/drawing8.JPG"
-                    }
-                ]'>
-                <image href="media/objects/drawing.png" />
-            </svg>
+  <h2>Contact me</h2>
 
-            <!-- TV -->
-            <svg class="object" id="tv" viewBox="0 0 573 1007" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-tv" data-info='[
-                    {"title": "I started performing my music live in 2018."},
-                    {"youtube_link": "https://youtube.com/embed/IGE0edObvQg"},
-                    {"youtube_link": "https://youtube.com/embed/DboV0z2ESrY"},
-                    {"youtube_link": "https://www.youtube.com/embed/884d6uevGto?si=aJ3otr9i0wAxMfN7"},
-                    {"youtube_link": "https://www.youtube.com/embed/SSba4est4xQ?si=06mprsnrXZ4aM5VQ"},
-                    {"youtube_link": "https://www.youtube.com/embed/3qDOEwwA9lQ?si=9ma5scvzLCsNOzd4"},
-                    {"youtube_link": "https://www.youtube.com/embed/ygp47Isii80?si=KRbOk0Go1OuXbOo_"}
+  <p>Feel free to reach out on <a target="_blank" rel="noopener" href="https://www.instagram.com/cheryltugademusic/">Instagram</a> or connect via <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/cheryl-tugade/">LinkedIn</a>. I like meeting new people :)</p>
 
-                ]'>
-                <image href="media/objects/tv.png" />
-            </svg>
-
-            <!-- Puzzle -->
-            <svg class="object" id="puzzle" viewBox="0 0 313 423" preserveAspectRatio="xMidYMid meet"preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-puzzle" data-info='[
-                    {"title": "I started creative coding in Oct 2024."},
-                    {"title": "Guess Who Sent the Text",
-                    "text": "I created a game for two people who text a lot. The game displays random texts between the two people, and you have to guess who sent the text. Check out the <a href=\"https://github.com/cheryltugade/GuessWhoSentTheText\" target=\"_blank\">code</a>.", 
-                    "image": "media/puzzle_popup/gwstt.gif",
-                    "image_orientation": "portrait",
-                    "link": "https://github.com/cheryltugade/GuessWhoSentTheText"},
-                    {"title": "A Gallery of \"Useless\" Projects",
-                    "text": "I drew, designed, and coded this website you’re on right now. Check out the <a href=\"https://github.com/cheryltugade/cheryltugade.github.io\" target=\"_blank\">code</a>.", 
-                    "image": "media/puzzle_popup/goup.jpg",
-                    "image_orientation": "landscape",
-                    "link": "https://github.com/cheryltugade/cheryltugade.github.io"},
-                    {"title": "On Definitions",
-                    "text": "I coded an interactive exploration of how experiences shape our definitions. This project was in collaboration with writer Mallika Chennupaty.", 
-                    "image": "media/puzzle_popup/on_definitions.gif",
-                    "image_orientation": "portrait"},
-                    {"title": "Conversations from a Silent Party",
-                    "text": "I built a digital wall of cards from a silent party I hosted. <a href=\"https://cheryltugade.github.io/silentparty/\" target=\"_blank\">Check it out</a>.", 
-                    "image": "media/puzzle_popup/cfasp.gif",
-                    "image_orientation": "landscape",
-                    "link": "https://cheryltugade.github.io/silentparty"}
-                ]'>
-                <image href="media/objects/puzzle.png" />
-            </svg>
-
-            <!-- Notebook -->
-            <svg class="object" id="notebook" viewBox="0 0 249 221" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-notebook" data-info='[
-                    {"title": "I wrote an answer on Quora every day from September - November 2023."},
-                    {
-                        "image_orientation": "landscape",
-                        "image": "media/notebook_popup/q1.jpg"
-                    },
-                    {
-                        "image_orientation": "landscape", 
-                        "image": "media/notebook_popup/q2.jpg"
-                    },
-                    {
-                        "image_orientation": "landscape",
-                        "image": "media/notebook_popup/q3.jpg"
-                    },
-                    {
-                        "image_orientation": "portrait",
-                        "image": "media/notebook_popup/q4.png"
-                    },
-                    {
-                        "image_orientation": "portrait",
-                        "image": "media/notebook_popup/q5.png"
-                    }
-                ]'>
-                <image href="media/objects/notebook.png" />
-            </svg>
-
-            <!-- Credits Poster -->
-            <svg class="object" id="credits-poster" viewBox="0 0 435 903" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-poster" data-info='[
-            {"title": "Credits for A Gallery of \"Useless\" Projects"},
-            {"title": "Code and Design", "text": "This website was coded and designed by me using Figma, HTML/CSS, and JavaScript. The code can be found <a href=\"https://github.com/cheryltugade/cheryltugade.github.io\" target=\"_blank\">here</a>.\n\nI was inspired by <a href=\"https://joshuas.world\" target=\"_blank\">joshuas.world</a>, <a href=\"https://joanramosrefusta.com\" target=\"_blank\">joanramosrefusta.com</a>, <a href=\"https://imaginaldisk.world/map\" target=\"_blank\">imaginaldisk.world/map</a>, <a href=\"https://clarakirkpatrick.com\" target=\"_blank\">clarakirkpatrick.com</a>, and <a href=\"https://bruno-simon.com\" target=\"_blank\">bruno-simon.com</a> in the making of this website. I highly recommend checking their websites out!"},
-            {"title": "Drawings", "text": "The <a href=\"https://www.onlygfx.com/office-trash-bin-png-transparent-svg-vector/\" target=\"_blank\">wastebasket</a> in the start page and Credits poster is from OnlyGFX.\n\nI drew the following objects inspired by images I found online: <a href=\"https://images.app.goo.gl/NXQWRvys9bCmFHMSA\" target=\"_blank\">light</a>, <a href=\"https://images.app.goo.gl/FwTBRnRPEFTK27fTA\" target=\"_blank\">puzzle</a>, <a href=\"https://images.app.goo.gl/afuVYQqDvGGVydbb6\" target=\"_blank\">notebook</a>, <a href=\"https://images.app.goo.gl/E2WzGLVr4HXX7BPk8\" target=\"_blank\">TV</a>, <a href=\"https://images.app.goo.gl/ZKfvVwPQfm4b529W8\" target=\"_blank\">stool</a>,  <a href=\"https://images.app.goo.gl/ywK9Posjg4tqY9cR8\" target=\"_blank\">shelf</a>.\n\nI drew the following objects by tracing over images I found online (making some changes along the way). The images are free for personal use: <a href=\"https://images.app.goo.gl/TmHcpqiV2Homcj8V6\" target=\"_blank\">books</a>, <a href=\"https://images.app.goo.gl/VDZfDptqAiiRYWBS6\" target=\"_blank\">trainers</a> (‘Scott Sports Running Shoes’ from Wallpapers.com), <a href=\"https://unsplash.com/photos/black-and-blue-turntable-on-brown-wooden-side-table-wYrByI2RKx8?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash\" target=\"_blank\">record player</a>, <a href=\"https://unsplash.com/photos/green-fabric-sofa-fZuleEfeA1Q?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash\" target=\"_blank\">couch</a>, <a href=\"https://unsplash.com/photos/blue-green-and-yellow-world-map-l68Z6eF2peA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash\" target=\"_blank\">world map</a>, <a href=\"https://unsplash.com/photos/brown-wooden-human-figure-on-black-surface-fcWrjVBqSrA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash\" target=\"_blank\">figurine</a>, <a href=\"https://unsplash.com/photos/red-and-white-candy-dispenser-M2iqCFbf58o\" target=\"_blank\">gumball machine</a>, <a href=\"https://unsplash.com/photos/basket-of-eggs-Jo2tCHAy-8E?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash\" target=\"_blank\">egg basket</a>. \n\nEverything else was originally drawn by me."},
-            {"title": "Sound Effects and Images", "text": "All sound effects were from <a href=\"https://pixabay.com/sound-effects\" target=\"_blank\">Pixabay</a>.\n\nThe sound effects for the following objects were by <a href=\"https://pixabay.com/users/freesound_community-46691455\" target=\"_blank\">freesound_community</a>: figurine, TV, puzzle, welcome mat, record player, gumball machine, books, notebook, drawing.\n\nThe sound effect for the credits poster was by <a href=\"https://pixabay.com/users/arunangshubanerjee-29054022\" target=\"_blank\">Arunanashu Banerjee</a>.\n\nThe sound effect for the couch was by <a href=\"https://pixabay.com/bg/users/ncone-34430863/\" target=\"_blank\">Sean Mendoza</a>.\n\nThe sound effect for the easter eggs was by <a href=\"https://pixabay.com/users/floraphonic-38928062\" target=\"_blank\">floraphonic</a>."},
-            {"title": "Thank you’s", "text": "Thank you to my little brother Orrin for coming up with night mode, helping draw the night sky animations, and being as excited about the website as me!\n\nThank you Mallika Chennupaty, Geena Yin, Michelle Tugade, and Zarmina Yousafzai for your ideas, feedback, and encouragement!"}
-            ]'>
-                <image href="media/objects/credits_poster.png" />
-            </svg>
-
-            <!-- Easter Eggs -->
-            <svg class="object" id="easter-eggs" viewBox="0 0 365 464" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-eggs" data-info='[
-                    {"title": "Congratulations! You’ve found the projects I wasn’t sure whether I would include..."},
-                    {"title": "jericho! improv and sketch comedy",
-                    "image": "media/easter_eggs_popup/jericho.jpg",
-                    "image_orientation": "landscape",
-                    "link": "https://sites.google.com/berkeley.edu/jerichoimprov/home",
-                    "text": "I was part of <a href=\"https://sites.google.com/berkeley.edu/jerichoimprov/home\" target=\"_blank\">jericho! improv and sketch comedy</a>, UC Berkeley’s oldest improv team from Spring 2024-2025."},
-                    {"title": "San Francisco Half-Marathon",
-                    "youtube_link": "https://www.youtube.com/embed/exBv47dm_48"},
-                    {"title": "Rap God Supersonic Verse",
-                    "youtube_link": "https://www.youtube.com/embed/o1XreVWPo_I?si=IUtzbtbY_S35DY5p"},
-                    {"title": "Date Aiden Video",
-                    "youtube_link": "https://www.youtube.com/embed/4PdxSgueS9k"},
-                    {"title": "Live Storytelling",
-                    "youtube_link": "https://www.youtube.com/embed/fpq1jWHrxDs"},
-                    {"title": "Project 30",
-                    "image": "media/easter_eggs_popup/project30.jpg",
-                    "image_orientation": "landscape",
-                    "link": "https://docs.google.com/document/d/1s-G2o1prYVz-Ti1uhtsHE6eDKhkaSCKg9Q5rGeSmj00/mobilebasic",
-                    "text": "I went to 10 museums, watched 10 movies, and played 10 video games in one month. I wrote some reflections on it <a href=\"https://docs.google.com/document/d/1s-G2o1prYVz-Ti1uhtsHE6eDKhkaSCKg9Q5rGeSmj00/mobilebasic\" target=\"_blank\">here</a>."},
-                    {"title": "Peer Counselling",
-                    "image": "media/easter_eggs_popup/sspc.png",
-                    "image_orientation": "portrait",
-                    "link": "https://sspc.studentorg.berkeley.edu/",
-                    "text": "I became a trained peer counselor at <a href=\"https://sspc.studentorg.berkeley.edu/in\" target=\"_blank\">SSPC</a> in Fall 2024, where I provided anonymous counseling appointments for UC Berkeley students."},
-                    {"title": "Tiny Home for a Month",
-                    "image": "media/easter_eggs_popup/tinyhome.png",
-                    "image_orientation": "portrait",
-                    "text": "I lived in a tiny home in San Francisco for a month in July 2023, just cause."},
-                    {"title": "Strangers Ask Me Personal Questions",
-                    "youtube_link": "https://www.youtube.com/embed/ZWB6kV6ZrrA"}
-                ]'>
-                <image href="media/objects/easter_eggs.png" />
-            </svg>
-
-            <!-- Figurine -->
-            <svg class="object" id="figurine" viewBox="0 0 116 299" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-figurine" data-info='[
-                    {"title": "I interviewed people reimagining the traditional career path from Sep 2023 - Jun 2024."},
-                    {"title": "Tucker Bryant: He Left Google to Be a Poet",
-                    "text": "<a href=\"https://cheryltugade.medium.com/tucker-bryant-he-left-google-to-be-a-poet-4e75d09187c9\" target=\"_blank\">Read the article!</a>",
-                    "image": "media/figurine_popup/tucker.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://cheryltugade.medium.com/tucker-bryant-he-left-google-to-be-a-poet-4e75d09187c9"},
-                    {"title": "Derek Chung: From Tech to Poke Franchise Entrepreneur",
-                    "text": "<a href=\"https://cheryltugade.medium.com/derek-chung-from-tech-to-poke-franchise-entrepreneur-a31e87d0697e\" target=\"_blank\">Read the article!</a>", 
-                    "image": "media/figurine_popup/derek.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://cheryltugade.medium.com/derek-chung-from-tech-to-poke-franchise-entrepreneur-a31e87d0697e"},
-                    {"title": "Chelsea Chan: Music Artist and Web Developer",
-                    "text": "<a href=\"https://medium.com/@cheryltugade/chelsea-chan-music-artist-and-web-developer-be43c52d930a\" target=\"_blank\">Read the article!</a>", 
-                    "image": "media/figurine_popup/chelsea.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://medium.com/@cheryltugade/chelsea-chan-music-artist-and-web-developer-be43c52d930a"},
-                    {"title": "The Creator of Wordle’s Advice: Don’t Try to Go Viral",
-                    "text": "<a href=\"https://cheryltugade.medium.com/the-creator-of-wordles-advice-don-t-try-to-go-viral-5aee27c964b7\" target=\"_blank\">Read the article!</a>\n\n(Disclaimer: This article was written about a talk of his I attended, I didn’t get to interview him)", 
-                    "image": "media/figurine_popup/josh.jpg",
-                    "image_orientation": "portrait",
-                    "link": "https://cheryltugade.medium.com/the-creator-of-wordles-advice-don-t-try-to-go-viral-5aee27c964b7"}
-                ]'>
-                <image href="media/objects/figurine.png" />
-            </svg>
-
-            <!-- 8-ball -->
-            <!-- <svg class="object" id="eight-ball" viewBox="0 0 241 294" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-whack-a-mole" data-info='[
-                    {"title": "Here’s something different: I made a virtual magic 8-ball for you."},
-                    {"title": "Ask it ‘What \"useless\" project should I start?’",
-                    "button": "Answer me"},
-                    {"title": "If anything the 8-ball said inspired you, I’d love to hear about it!",
-                    "text": "My email is cheryl@tugade.net :)"}
-                ]'>
-                <image href="media/objects/8-ball.png" />
-            </svg> -->
-
-            <!-- Books -->
-            <!-- <svg class="object" id="books" viewBox="0 0 249 269" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-books" data-info='[
-                    {"title": "I started reading more in March 2025."},
-                    {"title": "Some books I read", "image": "media/books_popup/books.png", "image_orientation": "portrait"}
-                ]'>
-                <image href="media/objects/books.png" />
-            </svg> -->
-
-            <svg class="hidden-object" id="books" viewBox="0 0 244 264" preserveAspectRatio="xMinYMid meet" data-sound="hover-sound-books" data-info='[]'>
-                <image href="media/objects/books.png" id="books-img-src"/>
-            </svg>
-
-            <!-- Clock -->
-            <svg class="hidden-object" id="clock" viewBox="0 0 368 542" preserveAspectRatio="xMinYMid meet" data-info='[]'>
-                <image href="media/objects/clock.png" id="clock-img-src"/>
-            </svg>
-
-            <!-- Map -->
-            <svg class="hidden-object" id="map" viewBox="0 0 559 566" preserveAspectRatio="xMinYMid meet" data-info='[]'>
-                <image href="media/objects/map.png" id="map-img-src"/>
-            </svg>
-
-            <!-- Trainers -->
-            <svg class="hidden-object" id="trainers" viewBox="0 0 626 363" preserveAspectRatio="xMinYMid meet" data-info='[]'>
-                <image href="media/objects/trainers.png" id="trainers-img-src"/>
-            </svg>
-
-            <!-- Berkeley Flag -->
-            <svg class="hidden-object" id="berkeley-flag" viewBox="0 0 530 306" preserveAspectRatio="xMinYMid meet" data-info='[]'>
-                <image href="media/objects/berkeley_flag.png" id="berkeley-flag-img-src"/>
-            </svg>
-
-                <image href="media/objects/berkeley_flag.png" />
-            </svg>
-
-            <!-- 1253 501-->
-            <svg class="object" id="couch" viewBox="0 0 1280 528" data-sound="hover-sound-couch" preserveAspectRatio="xMinYMid meet" data-info='[
-                    {"title": "I started a creative community with friends in August 2024."},
-                    {"title": "In-between Creatives",
-                    "text": "We started <a href=\"https://www.instagram.com/inbetween_creatives\" target=\"_blank\">In-between Creatives</a> for people who wish they made more time for creativity amidst daily responsibilites. So far, we’ve hosted workshops with guest creatives Célin Do, Tucker Bryant, and Malaka Gharib!",
-                    "image": "media/couch_popup/logo.jpeg",
-                    "image_orientation": "portrait",
-                    "link": "https://www.instagram.com/inbetween_creatives"}
-                ]'>
-                <image href="media/objects/couch.png" id="couch-img-src" />
-            </svg>
-
-            <!-- Light -->
-            <svg class="hidden-object" id="light" viewBox="0 0 464 209" preserveAspectRatio="xMinYMid meet" data-info='[]'>
-                <image href="media/objects/light.png" id="light-img-src"/>
-            </svg>
-
-            <!-- Speech Bubble -->
-            <svg class="speech-bubble" viewBox="0 0 592 384" preserveAspectRatio="xMinYMid meet" data-info='[]'>
-                <image href="media/other/speech_bubble.png" id="speech-bubble-img-src"/>
-            </svg>
-
-            <!-- Popup -->
-            <div class="info-popup" id="popup">
-                <button class="close-btn">
-                    <img src="media/icons/cross.png" alt="Previous" class="btn-icon">
-                </button>
-                <!-- <p class="next-slide-text">Go to next slide</p> -->
-                <div class="slide-dots" id="slide-dots"></div>               
-                <div id="popup-slides"></div>
-                <div class="popup-nav">
-                    <button class="nav-btn prev-btn">
-                        <img src="media/icons/left_arrow.png" alt="Previous" class="btn-icon">
-                    </button>
-                    <button class="nav-btn next-btn">
-                        <img src="media/icons/right_arrow.png" alt="Previous" class="btn-icon">
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-    
-    <script src="script.js"></script>
-
-</body>
-
-</html>
+</body></html>

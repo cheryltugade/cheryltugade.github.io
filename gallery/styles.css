@@ -672,9 +672,6 @@ body.interactions-enabled .object:hover {
 /***
  * Mobile Disclaimer
  */
-/***
- * Mobile Disclaimer
- */
 #mobile-disclaimer {
     position: fixed;
     inset: 0;
@@ -684,7 +681,7 @@ body.interactions-enabled .object:hover {
     z-index: 9999;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
-    font-family: "Gloria Hallelujah", sans-serif;
+    font-family: "Gloria Hallelujah", "Comic Sans MS", cursive;
 
     scroll-snap-type: y mandatory;
     scroll-behavior: smooth;
@@ -692,6 +689,10 @@ body.interactions-enabled .object:hover {
 
 #mobile-disclaimer.visible {
     display: block;
+}
+
+#mobile-disclaimer.hidden {
+    display: none !important;
 }
 
 /* First screen: fills the viewport, content centered */
@@ -743,14 +744,21 @@ body.interactions-enabled .object:hover {
     align-items: center;
 
     scroll-snap-align: start;
-    scroll-snap-stop: always;
+}
+
+/* Snap point at the end so the bottom of the preview doesn't spring back */
+.mobile-preview-panel::after {
+    content: "";
+    display: block;
+    height: 24px;
+    scroll-snap-align: end;
 }
 
 .mobile-preview-heading {
-    font-size: clamp(1.15rem, 5.5vw, 1.5rem);   /* was clamp(1rem, 4.5vw, 1.3rem) */
+    font-size: clamp(1.15rem, 5.5vw, 1.5rem);
     margin: 0 0 1.5rem;
     text-align: center;
-    max-width: 560px;   /* was 640px */
+    max-width: 560px;
 }
 
 .mobile-preview {
@@ -758,7 +766,7 @@ body.interactions-enabled .object:hover {
     flex-direction: column;
     gap: 1.25rem;
     width: 100%;
-    max-width: 560px;   /* was 640px — keeps images aligned with the text */
+    max-width: 560px;
 }
 
 .mobile-preview img {
@@ -784,8 +792,4 @@ body.interactions-enabled .object:hover {
     #mobile-disclaimer {
         display: block;
     }
-}
-
-#mobile-disclaimer.hidden {
-    display: none !important;
 }

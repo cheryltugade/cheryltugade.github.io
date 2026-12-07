@@ -428,6 +428,8 @@ objects.forEach((object) => {
                 sound.volume = 0.05;
             } else if (soundId === "hover-sound-figurine" || soundId === "hover-sound-poster" || soundId === "hover-sound-tv") {
                 sound.volume = 0.1;
+            } else if (soundId === "hover-sound-parent-picture") {
+                sound.volume = 0.4;
             } else {
                 sound.volume = 0.3;
             }

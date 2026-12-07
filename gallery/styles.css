@@ -176,6 +176,12 @@ body.interactions-enabled .object:hover {
     bottom: 42%;
 }
 
+#parent-picture {
+    width: 3.5%;
+    left: 5.5%;
+    bottom: 50%;
+}
+
 #eight-ball {
     width: 4.5%;
     left: 19.2%;

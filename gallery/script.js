@@ -174,6 +174,17 @@ function createSlides(info) {
             `;
         }
 
+        if (slide.pdf_path) {
+            slideContent += `
+                <div class="popup-pdf-div">
+                    <iframe src="${slide.pdf_path}#toolbar=0&navpanes=0&scrollbar=0" class="popup-pdf-iframe" allowfullscreen>
+                    <p>Your browser does not support iframes. 
+                        <a href="${slide.pdf_path}">Download the PDF</a>.</p>
+                    </iframe>
+                </div>
+            `;
+        }
+
         if (slide.link && slide.image) {
             slideContent += `
                 <a class="popup-link" id="${slide.image_orientation}" href="${slide.link}" target="_blank">

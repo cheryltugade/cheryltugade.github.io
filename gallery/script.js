@@ -7,13 +7,20 @@ let currentSlides = [];
 let bouncingNextBtnOn = true;
 
 /***
- * Object interactions stay locked until the user dismisses the tutorial.
+ * Object interactions should be locked if:
+ * 1) the user has not yet acknowledged the tutorial, or
+ * 2) a popup is open
  */
 let objectInteractionsEnabled = false;
 
 function enableObjectInteractions() {
     objectInteractionsEnabled = true;
     document.body.classList.add('interactions-enabled');
+}
+
+function disableObjectInteractions() {
+    objectInteractionsEnabled = false;
+    document.body.classList.remove('interactions-enabled');
 }
 
 /***
@@ -359,6 +366,9 @@ document.querySelectorAll('.object').forEach(object => {
         if (!objectInteractionsEnabled) return;
 
         e.stopPropagation();
+        
+        // Disable object interaciton when a popup is open
+        disableObjectInteractions();    
 
         const popup = document.getElementById('popup');
         createSlides(this.dataset.info);
@@ -371,6 +381,8 @@ document.querySelectorAll('.object').forEach(object => {
  */
 document.querySelector('.close-btn').addEventListener('click', () => {
     document.getElementById('popup').style.display = 'none';
+    // Re-enable pop-up interactions now that no popup is open
+    enableObjectInteractions();
 });
 
 
@@ -456,6 +468,8 @@ objects.forEach((object) => {
 
 /***
  * This function closes the pop-up when anywhere outside the pop-up is clicked.
+ * 
+ * closePopup handles checking that the popup was open prior, and the click was not on the popup.
  */
 window.addEventListener('click', function(event) {
     closePopup()
@@ -464,9 +478,11 @@ window.addEventListener('click', function(event) {
 
 function closePopup() {
     const popup = document.getElementById('popup');
+    const wasOpen = popup.style.display === 'block';
 
     if (event.target !== popup && !popup.contains(event.target)) {
         popup.style.display = 'none';
+        if (wasOpen) enableObjectInteractions();
     }
 }
 
